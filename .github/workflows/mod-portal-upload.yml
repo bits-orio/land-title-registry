@@ -26,7 +26,7 @@ jobs:
       FACTORIO_API_KEY: ${{ secrets.FACTORIO_API_KEY }}
       DISCORD_ANNOUNCEMENTS_WEBHOOK: ${{ secrets.DISCORD_ANNOUNCEMENTS_WEBHOOK }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Resolve tag
         id: tag

@@ -22,7 +22,7 @@ jobs:
       DISCORD_ANNOUNCEMENTS_WEBHOOK: ${{ secrets.DISCORD_ANNOUNCEMENTS_WEBHOOK }}
       FACTORIO_API_KEY: ${{ secrets.FACTORIO_API_KEY }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0  # need history so we can compare against older tags
 
@@ -142,7 +142,7 @@ jobs:
 
       - name: Create GitHub Release
         id: release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: ${{ steps.info.outputs.folder }}.zip
           # Curated notes from changelog.txt. We don't use
